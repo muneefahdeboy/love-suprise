@@ -1,0 +1,107 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to bottom, #140018, #2b0033);
+  color: white;
+  text-align: center;
+  overflow-x: hidden;
+}
+
+.page {
+  display: none;
+  padding: 60px 20px;
+  min-height: 100vh;
+}
+
+.page.active {
+  display: block;
+}
+
+input {
+  padding: 12px;
+  width: 280px;
+  margin: 15px;
+  border-radius: 5px;
+  border: none;
+}
+
+button {
+  padding: 12px 25px;
+  background: #7a00cc;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  background: #a300ff;
+}
+
+.final {
+  background-image: url("images/romantic.jpg");
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  background: rgba(20, 0, 30, 0.85);
+}
+
+.content {
+  position: relative;
+  z-index: 2;
+  max-width: 700px;
+  margin: auto;
+}
+
+#letter {
+  display: none;
+  margin-top: 30px;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.signature {
+  margin-top: 40px;
+  font-style: italic;
+  color: #d9a6ff;
+}
+
+/* Fade-in animation */
+.fade-in {
+  opacity: 0;
+  animation: fadeIn 2s forwards;
+}
+
+.fade-in-delayed {
+  opacity: 0;
+  animation: fadeIn 2s forwards 1.5s;
+}
+
+@keyframes fadeIn {
+  to { opacity: 1; }
+}
+
+/* Particles */
+.particle {
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  background: #a600ff;
+  border-radius: 50%;
+  opacity: 0.7;
+  top: -10px;
+  animation: fall linear infinite;
+}
+
+@keyframes fall {
+  to { transform: translateY(100vh); opacity: 0; }
+}
