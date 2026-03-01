@@ -1,54 +1,50 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>Property of Habibyy – Built by His Future Wife Omri</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Habibyy - Built by his future wife Omri 💜</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<audio id="bgMusic" loop>
-  <source src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_c8b1c1b8b3.mp3?filename=romantic-background-110997.mp3" type="audio/mpeg">
-</audio>
+  <!-- Login Screen -->
+  <div class="login-screen">
+    <h1>This universe belongs to two souls.</h1>
+    <p>And one of them is trying to enter right now...</p>
 
-<div id="page1" class="page active">
-  <h1 class="fade-in">This universe belongs to two souls.</h1>
-  <p class="fade-in fade-in-delayed">And one of them is trying to enter right now...</p>
-  <input type="password" id="password" placeholder="Enter the only date combination that matters">
-  <button onclick="checkPassword()">Enter</button>
-  <p id="error"></p>
-</div>
+    <input 
+      type="text" 
+      id="password-input" 
+      placeholder="Enter the only date combination that matters"
+    >
+    <button id="enter-btn">Enter</button>
+  </div>
 
-<div id="page2" class="page">
-  <h1 class="fade-in">Before I let you in...</h1>
-  <p class="fade-in fade-in-delayed">Who rejected who first?</p>
-  <p class="fade-in fade-in-delayed">Who gets dramatic first?</p>
-  <p class="fade-in fade-in-delayed">Who says sorry last?</p>
-  <button onclick="nextPage()">Continue if you dare</button>
-</div>
+  <!-- Main Surprise Content -->
+  <div id="main-content" class="hidden">
+    <div class="card">
+      <h1>Habibyy 💜</h1>
 
-<div id="page3" class="page final">
-  <div class="overlay"></div>
-  <div class="content">
-    <h1 class="fade-in">You annoy me.</h1>
-    <h1 class="fade-in fade-in-delayed">You frustrate me.</h1>
-    <h1 class="fade-in fade-in-delayed">You stress my entire existence.</h1>
-    <h2 class="fade-in">But you are mine.</h2>
-    <h2 class="fade-in fade-in-delayed">And I don’t share what is mine.</h2>
-    <h2 class="fade-in fade-in-delayed">In every lifetime... I choose you.</h2>
+      <p class="dramatic-text">
+        i want to be ur wife, the mother of ur kids forever and ever.  
+        i will keep choosing u.  
+        fight hard for us habibyy.  
+        i trust u and i know my man is not weak —  
+        he is a hero to me and our future kids.  
 
-    <button onclick="showLetter()">Open when you miss me</button>
+        i love you so much.  
+        and this is my first gift for u baby.  
 
-    <div id="letter">
-      <p>
-        i want to be ur wife the mother of ur kids forever and ever i will keep choosing u, fight hard for us habibyy i trust u and i know my man is not weak he is a hero to me and our future kids..... i love you so much and this is my first gift for u baby i wish u like it......tho, u don't like reading long messages
+        tho… u don't like reading long messages 😌
       </p>
+
       <p class="signature">
-        Designed. Coded. Created by the girl who chose you. 💜
+        — built by your future wife, Omri 💜
       </p>
     </div>
   </div>
-</div>
 
-<script src="script.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>

@@ -1,107 +1,74 @@
 body {
   margin: 0;
-  font-family: Arial, sans-serif;
-  background: linear-gradient(to bottom, #140018, #2b0033);
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: linear-gradient(135deg, #1b0033, #3a0066);
   color: white;
   text-align: center;
-  overflow-x: hidden;
 }
 
-.page {
-  display: none;
-  padding: 60px 20px;
-  min-height: 100vh;
+/* Center login screen */
+.login-screen {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
 }
 
-.page.active {
-  display: block;
-}
-
+/* Input */
 input {
   padding: 12px;
-  width: 280px;
-  margin: 15px;
-  border-radius: 5px;
+  width: 260px;
+  border-radius: 6px;
   border: none;
+  margin-top: 15px;
+  text-align: center;
+  font-size: 14px;
 }
 
+/* Button */
 button {
-  padding: 12px 25px;
-  background: #7a00cc;
-  color: white;
+  margin-top: 10px;
+  padding: 10px 25px;
+  border-radius: 6px;
   border: none;
-  border-radius: 5px;
-  cursor: pointer;
+  background-color: #8a2be2;
+  color: white;
   font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ease;
 }
 
 button:hover {
-  background: #a300ff;
+  background-color: #b266ff;
 }
 
-.final {
-  background-image: url("images/romantic.jpg");
-  background-size: cover;
-  background-position: center;
-  position: relative;
-}
-
-.overlay {
-  position: absolute;
-  top: 0;
-  left: 0;
-  height: 100%;
-  width: 100%;
-  background: rgba(20, 0, 30, 0.85);
-}
-
-.content {
-  position: relative;
-  z-index: 2;
-  max-width: 700px;
-  margin: auto;
-}
-
-#letter {
+/* Hidden class */
+.hidden {
   display: none;
-  margin-top: 30px;
-  font-size: 18px;
-  line-height: 1.6;
 }
 
+/* Main card */
+.card {
+  margin: 80px auto;
+  max-width: 600px;
+  background-color: rgba(0, 0, 0, 0.4);
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 0 25px rgba(138, 43, 226, 0.6);
+}
+
+/* Dramatic text */
+.dramatic-text {
+  margin-top: 20px;
+  line-height: 1.8;
+  font-size: 17px;
+}
+
+/* Signature */
 .signature {
-  margin-top: 40px;
+  margin-top: 30px;
   font-style: italic;
-  color: #d9a6ff;
-}
-
-/* Fade-in animation */
-.fade-in {
-  opacity: 0;
-  animation: fadeIn 2s forwards;
-}
-
-.fade-in-delayed {
-  opacity: 0;
-  animation: fadeIn 2s forwards 1.5s;
-}
-
-@keyframes fadeIn {
-  to { opacity: 1; }
-}
-
-/* Particles */
-.particle {
-  position: absolute;
-  width: 8px;
-  height: 8px;
-  background: #a600ff;
-  border-radius: 50%;
-  opacity: 0.7;
-  top: -10px;
-  animation: fall linear infinite;
-}
-
-@keyframes fall {
-  to { transform: translateY(100vh); opacity: 0; }
+  opacity: 0.8;
 }
